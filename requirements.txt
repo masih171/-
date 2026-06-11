@@ -1,0 +1,7 @@
+streamlit
+matplotlib
+math
+numpy
+sklearn
+keras
+PIL
