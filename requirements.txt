@@ -2,5 +2,6 @@ streamlit
 matplotlib
 numpy
 scikit-learn
+tensorflow
 keras
 Pillow
